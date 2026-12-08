@@ -375,7 +375,6 @@ func (s *Server) applyECH(conf *tls.Config) error {
 	}
 
 	log.Printf("ECH Enabled: true")
-	log.Printf("ECH Key (Base64): '%s'", s.opts.ECHKey)
 	key, err := base64.StdEncoding.DecodeString(s.opts.ECHKey)
 	if err != nil {
 		return fmt.Errorf("failed to decode ech-key: %w", err)
